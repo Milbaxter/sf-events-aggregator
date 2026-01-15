@@ -17,9 +17,9 @@ A web-based events aggregator that displays public events in San Francisco on an
 2. **lu.ma** - via public discovery API (no auth required)
 
 ### Time Window
-- **Default view:** Next 30 days
-- **Data pull window:** Up to 2 months ahead
-- **Past events:** Hidden completely (not displayed, can be purged from DB)
+- **Default view:** Next 7 days
+- **Data pull window:** 1 week ahead only
+- **Past events:** Hidden completely (not displayed, purged on each sync)
 
 ---
 
@@ -33,15 +33,16 @@ Each event record contains:
 - `end_time` - End date and time (ISO 8601, optional)
 - `location` - Venue name/address
 - `coordinates` - Lat/lng for map placement
-- `price` - Normalized: "Free" or "$XX" or "$XX-$YY" range
 - `source` - Origin platform ("luma" or "eventbrite")
 - `source_url` - Direct link to original event page
 - `source_id` - ID from the source platform
 
 ### Location Handling
 - **Precise locations:** Standard map marker at exact coordinates
+- **Missing coordinates:** Use Google Geocoding API to convert address to lat/lng
 - **Fuzzy locations** (e.g., "Downtown SF"): Display as **radius/zone overlay** on the map
 - Events outside SF bounding box are filtered out during ingestion
+- Events that fail geocoding (no valid address) are skipped
 
 ### Recurring Events
 - Each occurrence is stored as a **separate event record**
@@ -58,7 +59,7 @@ Each event record contains:
 ## Data Pipeline
 
 ### Update Frequency
-- **Scheduled batch syncs** 2-3 times daily (e.g., 6am, 2pm, 10pm PST)
+- **Scheduled batch sync once daily** (e.g., 6am PST)
 - Run via GitHub Actions cron
 - No real-time updates
 
@@ -76,7 +77,9 @@ Each event record contains:
   - `url`, `eventbrite_event_id`
   - `is_online_event` (filter these out)
 - **No API key required** - public HTML scraping
-- **Note:** Scrape respectfully with delays between requests; ~50 pages max to get all SF events
+- **Rate limiting:** 1-2 second delay between page requests to avoid blocking
+- **Page limit:** Fetch first 5-10 pages only (events are sorted by date, so this covers ~1 week)
+- Filter events to only include those within the next 7 days
 
 #### Lu.ma (via Public Discovery API)
 - **Approach:** Use lu.ma's public discovery API (no authentication required)
@@ -128,17 +131,16 @@ Each event record contains:
 **Minimal information only:**
 - Event title
 - Date and time
-- Price ("Free" or amount/range)
 - Link to original source (opens in new tab)
 
-Users click through to source site for full event details.
+Users click through to source site for full details (including price).
 
 ### Time Filtering
 **Quick filter buttons only** (no calendar picker):
 - Today
+- Tomorrow
 - This Weekend
-- This Week
-- This Month (default)
+- All (default - shows full week)
 
 **Filtering logic:** Date-only (shows all events on selected dates regardless of whether they've started)
 
@@ -187,14 +189,22 @@ Users click through to source site for full event details.
 #### Google Maps API Key
 - Go to: https://console.cloud.google.com/
 - Create a new project
-- Enable "Maps JavaScript API"
+- Enable **"Maps JavaScript API"** (for frontend map display)
+- Enable **"Geocoding API"** (for converting addresses to coordinates)
 - Create credentials (API key)
-- Restrict key to your Vercel domain (optional but recommended)
-- Store as environment variable in Vercel: `NEXT_PUBLIC_GOOGLE_MAPS_KEY`
+- Restrict key to your Vercel domain for Maps JS API (optional but recommended)
+- Store as:
+  - `NEXT_PUBLIC_GOOGLE_MAPS_KEY` in Vercel (for frontend)
+  - `GOOGLE_MAPS_KEY` as GitHub secret (for geocoding in sync job)
 
 ### Environment Variables (Vercel)
 ```
 NEXT_PUBLIC_GOOGLE_MAPS_KEY - for frontend map
+```
+
+### Repository Secrets (GitHub)
+```
+GOOGLE_MAPS_KEY - for geocoding during data sync
 ```
 
 **Note:** No API keys needed for data sources - both lu.ma and Eventbrite are accessed via public endpoints/scraping.
@@ -216,15 +226,17 @@ NEXT_PUBLIC_GOOGLE_MAPS_KEY - for frontend map
 | Aspect | Decision |
 |--------|----------|
 | Geographic scope | SF general area |
-| Event sources | Eventbrite API + lu.ma public API |
+| Time window | 1 week ahead |
+| Event sources | Eventbrite (scraping) + lu.ma (public API) |
 | Virtual events | Excluded |
-| Update frequency | 2-3x daily batches |
+| Update frequency | Once daily |
 | Deduplication | Conservative (exact match only) |
 | Categories | None |
 | User accounts | None (fully anonymous) |
-| Event detail level | Minimal popup, link to source |
-| Time filtering | Quick buttons only |
+| Event detail level | Minimal popup (no price), link to source |
+| Time filtering | Quick buttons (Today, Tomorrow, Weekend, All) |
 | Map provider | Google Maps |
+| Geocoding | Google Geocoding API for missing coordinates |
 | Hosting | Vercel |
 | Data sync | GitHub Actions |
 | Data storage | JSON file in repo |
