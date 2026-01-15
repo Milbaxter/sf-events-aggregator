@@ -14,7 +14,7 @@ A web-based events aggregator that displays public events in San Francisco on an
 
 ### Event Sources (Initial Launch)
 1. **Eventbrite** - via official API (search SF location)
-2. **lu.ma** - via iCal feeds from curated SF calendars (see Data Pipeline section)
+2. **lu.ma** - via public discovery API (no auth required)
 
 ### Time Window
 - **Default view:** Next 30 days
@@ -70,17 +70,17 @@ Each event record contains:
 - Filter: Physical events only (exclude online)
 - **Requires:** Eventbrite API key (see Setup section)
 
-#### Lu.ma (via iCal Feeds)
-- **Approach:** Fetch iCal (.ics) feeds from popular SF-focused calendars
-- No web scraping required - just HTTP GET + iCal parsing
-- **Initial calendars to monitor:**
-  - `luma.com/genai-sf` - Bond AI / SF tech & AI events
-  - `luma.com/ai-sf` - AI events
-  - `luma.com/SFUXD` - UX/Design community
-  - `luma.com/sfbayea` - EA community
-  - Additional calendars can be added to config over time
-- iCal feed URL pattern: Found on each calendar page (RSS/iCal icon)
-- **Note:** This captures events from curated calendars, not every lu.ma event in SF. More calendars can be added as discovered.
+#### Lu.ma (via Public Discovery API)
+- **Approach:** Use lu.ma's public discovery API (no authentication required)
+- **Endpoint:** `https://api.lu.ma/discover/get-paginated-events`
+- **Parameters:**
+  - `place_api_id=discplace-BDj7GNbGlsF7Cka` (SF place ID)
+  - `limit=40` (events per request)
+  - `cursor=<next_cursor>` (for pagination)
+- **Response includes:** Event name, start/end times, coordinates, address, event URL
+- **Pagination:** Use `next_cursor` from response to fetch more; continue until `has_more=false`
+- **No API key required** - this is the same endpoint lu.ma's website uses
+- Filter out `location_type: "online"` events during ingestion
 
 ### Infrastructure
 - **Data sync jobs:** GitHub Actions (scheduled workflows)
@@ -204,7 +204,6 @@ NEXT_PUBLIC_GOOGLE_MAPS_KEY - for frontend map
 ## Future Considerations (Not in Initial Scope)
 - Additional cities
 - More event sources (Meetup, Facebook Events)
-- More lu.ma calendars
 - Category filtering
 - User accounts and saved events
 - Search functionality
@@ -217,7 +216,7 @@ NEXT_PUBLIC_GOOGLE_MAPS_KEY - for frontend map
 | Aspect | Decision |
 |--------|----------|
 | Geographic scope | SF general area |
-| Event sources | Eventbrite API + lu.ma iCal feeds |
+| Event sources | Eventbrite API + lu.ma public API |
 | Virtual events | Excluded |
 | Update frequency | 2-3x daily batches |
 | Deduplication | Conservative (exact match only) |
