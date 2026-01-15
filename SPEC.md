@@ -64,11 +64,19 @@ Each event record contains:
 
 ### Event Source Details
 
-#### Eventbrite
-- Use official Eventbrite API
-- Search query: Events within SF bounding box
-- Filter: Physical events only (exclude online)
-- **Requires:** Eventbrite API key (see Setup section)
+#### Eventbrite (via HTML Scraping)
+- **Approach:** Scrape embedded JSON from Eventbrite's search pages (official API deprecated public search in 2020)
+- **Endpoint:** `https://www.eventbrite.com/d/ca--san-francisco/all-events/?page=N`
+- **Data location:** `window.__SERVER_DATA__` JSON embedded in HTML
+- **Path to events:** `search_data.events.results[]`
+- **Pagination:** Use `?page=N` parameter (1-indexed), check `pagination.page_count` for total pages
+- **Available data per event:**
+  - `name`, `start_date`, `start_time`, `end_date`, `end_time`
+  - `primary_venue.address` (includes lat/lng coordinates)
+  - `url`, `eventbrite_event_id`
+  - `is_online_event` (filter these out)
+- **No API key required** - public HTML scraping
+- **Note:** Scrape respectfully with delays between requests; ~50 pages max to get all SF events
 
 #### Lu.ma (via Public Discovery API)
 - **Approach:** Use lu.ma's public discovery API (no authentication required)
@@ -176,12 +184,7 @@ Users click through to source site for full event details.
 
 ### API Keys Needed
 
-#### 1. Eventbrite API Key
-- Go to: https://www.eventbrite.com/platform/api-keys
-- Create an account and generate an API key
-- Store as GitHub secret: `EVENTBRITE_API_KEY`
-
-#### 2. Google Maps API Key
+#### Google Maps API Key
 - Go to: https://console.cloud.google.com/
 - Create a new project
 - Enable "Maps JavaScript API"
@@ -189,15 +192,12 @@ Users click through to source site for full event details.
 - Restrict key to your Vercel domain (optional but recommended)
 - Store as environment variable in Vercel: `NEXT_PUBLIC_GOOGLE_MAPS_KEY`
 
-### Repository Secrets (GitHub)
-```
-EVENTBRITE_API_KEY - for data sync jobs
-```
-
 ### Environment Variables (Vercel)
 ```
 NEXT_PUBLIC_GOOGLE_MAPS_KEY - for frontend map
 ```
+
+**Note:** No API keys needed for data sources - both lu.ma and Eventbrite are accessed via public endpoints/scraping.
 
 ---
 
