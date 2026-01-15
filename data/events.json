@@ -1,0 +1,1573 @@
+{
+  "events": [
+    {
+      "id": "luma-evt-Cg7RasEIA6zvgg8",
+      "title": "The Reverse BioMed Summit - JPM 2026",
+      "start_time": "2026-01-16T00:00:00.000Z",
+      "end_time": "2026-01-16T04:00:00.000Z",
+      "location": "San Francisco",
+      "coordinates": {
+        "lat": 37.7825,
+        "lng": -122.41
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/LSEJPM26",
+      "source_id": "evt-Cg7RasEIA6zvgg8"
+    },
+    {
+      "id": "luma-evt-z2H0Vs9OP1OIcS9",
+      "title": "Brex: Commercial AE Mixer",
+      "start_time": "2026-01-16T00:30:00.000Z",
+      "end_time": "2026-01-16T03:00:00.000Z",
+      "location": "San Francisco",
+      "coordinates": {
+        "lat": 37.7825,
+        "lng": -122.3925
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/qqhvmx15",
+      "source_id": "evt-z2H0Vs9OP1OIcS9"
+    },
+    {
+      "id": "luma-evt-2yTtVelOIBJ0ysJ",
+      "title": "5050 at JPM",
+      "start_time": "2026-01-16T01:00:00.000Z",
+      "end_time": "2026-01-16T04:00:00.000Z",
+      "location": "192 Museum Way, San Francisco, CA 94114, USA",
+      "coordinates": {
+        "lat": 37.763884999999995,
+        "lng": -122.43904909999999
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/3hpjwkjv",
+      "source_id": "evt-2yTtVelOIBJ0ysJ"
+    },
+    {
+      "id": "luma-evt-5nQxywjmhIFR8iG",
+      "title": "Atombeat Happy Hour @ JPM Week 2026",
+      "start_time": "2026-01-16T01:00:00.000Z",
+      "end_time": "2026-01-16T03:00:00.000Z",
+      "location": "San Francisco",
+      "coordinates": {
+        "lat": 37.785,
+        "lng": -122.41
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/6moomaak",
+      "source_id": "evt-5nQxywjmhIFR8iG"
+    },
+    {
+      "id": "luma-evt-WNPcDcywccA2YXm",
+      "title": "GLP-1: From Obesity to Longevity",
+      "start_time": "2026-01-16T01:00:00.000Z",
+      "end_time": "2026-01-16T03:30:00.000Z",
+      "location": "101 Mission St, San Francisco, CA 94105, USA",
+      "coordinates": {
+        "lat": 37.7922,
+        "lng": -122.3941482
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/fyxr0js5",
+      "source_id": "evt-WNPcDcywccA2YXm"
+    },
+    {
+      "id": "luma-evt-cJR1C5tMjVqNdik",
+      "title": "⚕️ HealthTech Week Pitch Competition – Finalist Run-off, Awards, & Reception ⚕️ (@JPM) in Partnership with theBioGentic & MedStartr",
+      "start_time": "2026-01-16T01:00:00.000Z",
+      "end_time": "2026-01-16T04:00:00.000Z",
+      "location": "The Foundry SF, 1425 Folsom St, San Francisco, CA 94103, USA",
+      "coordinates": {
+        "lat": 37.7723519,
+        "lng": -122.41301369999998
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/pitchfinals",
+      "source_id": "evt-cJR1C5tMjVqNdik"
+    },
+    {
+      "id": "luma-evt-RbmfClcKcwR015Z",
+      "title": "Low Latency, High Spin Happy Hour (hosted by Baseten & LMArena)",
+      "start_time": "2026-01-16T01:00:00.000Z",
+      "end_time": "2026-01-16T04:00:00.000Z",
+      "location": "SPIN San Francisco, 690 Folsom St #100, San Francisco, CA 94107, USA",
+      "coordinates": {
+        "lat": 37.7842349,
+        "lng": -122.3992112
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/rl9eqtl6",
+      "source_id": "evt-RbmfClcKcwR015Z"
+    },
+    {
+      "id": "luma-evt-EFBLxGGNTeImJi0",
+      "title": "Product/Market Fit for Climate Startups",
+      "start_time": "2026-01-16T01:00:00.000Z",
+      "end_time": "2026-01-16T03:00:00.000Z",
+      "location": "9Zero Climate Innovation Hub, 350 California St 4th floor, San Francisco, CA 94104, USA",
+      "coordinates": {
+        "lat": 37.793407,
+        "lng": -122.400844
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/zoylh84u",
+      "source_id": "evt-EFBLxGGNTeImJi0"
+    },
+    {
+      "id": "luma-evt-U4BR6vZoWyrHhjq",
+      "title": "Stablecoin Speakeasy",
+      "start_time": "2026-01-16T01:00:00.000Z",
+      "end_time": "2026-01-16T04:00:00.000Z",
+      "location": "San Francisco",
+      "coordinates": {
+        "lat": 37.8,
+        "lng": -122.4
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/b9bv36yq",
+      "source_id": "evt-U4BR6vZoWyrHhjq"
+    },
+    {
+      "id": "luma-evt-4kxMRFo9m1UOePZ",
+      "title": "The Future of Work Mixer + Open Demos: Worktech, Robotics & Healthcare",
+      "start_time": "2026-01-16T01:00:00.000Z",
+      "end_time": "2026-01-16T05:00:00.000Z",
+      "location": "San Francisco",
+      "coordinates": {
+        "lat": 37.7875,
+        "lng": -122.395
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/pgvpc0sl",
+      "source_id": "evt-4kxMRFo9m1UOePZ"
+    },
+    {
+      "id": "eventbrite-1979079928341",
+      "title": "PRSA-SF January 2026 Mixer",
+      "start_time": "2026-01-15T17:00:00",
+      "end_time": "2026-01-15T19:00:00",
+      "location": "1625 Post Street, San Francisco, CA 94115",
+      "coordinates": {
+        "lat": 37.7856386,
+        "lng": -122.4284396
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/prsa-sf-january-2026-mixer-tickets-1979079928341",
+      "source_id": "1979079928341"
+    },
+    {
+      "id": "luma-evt-CIJDuyjxAQdIV3l",
+      "title": "AI for Engineering Leaders: Launch Dinner by Entelligence.ai",
+      "start_time": "2026-01-16T01:30:00.000Z",
+      "end_time": "2026-01-16T05:30:00.000Z",
+      "location": "San Francisco",
+      "coordinates": {
+        "lat": 37.7875,
+        "lng": -122.3875
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/6fk8fqyf",
+      "source_id": "evt-CIJDuyjxAQdIV3l"
+    },
+    {
+      "id": "luma-evt-GbXrgzXxsE8zc1b",
+      "title": "AI Startups Shaping 2026",
+      "start_time": "2026-01-16T01:30:00.000Z",
+      "end_time": "2026-01-16T04:30:00.000Z",
+      "location": "Mission Dolores Manor - Tech Founders' Coliving, 822 S Van Ness Ave, San Francisco, CA 94110, USA",
+      "coordinates": {
+        "lat": 37.759966,
+        "lng": -122.4174152
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/cmlc5mvr",
+      "source_id": "evt-GbXrgzXxsE8zc1b"
+    },
+    {
+      "id": "luma-evt-jbadBOwjL43sKuV",
+      "title": "BioPioneers @ JPM: Builders, Backers & Biotech",
+      "start_time": "2026-01-16T01:30:00.000Z",
+      "end_time": "2026-01-16T03:30:00.000Z",
+      "location": "Barbarossa Lounge, 714 Montgomery St, San Francisco, CA 94111, USA",
+      "coordinates": {
+        "lat": 37.795887,
+        "lng": -122.4032164
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/sd601i04",
+      "source_id": "evt-jbadBOwjL43sKuV"
+    },
+    {
+      "id": "luma-evt-ntADIwnXdcH8MYQ",
+      "title": "Boltz Launch - San Francisco",
+      "start_time": "2026-01-16T01:30:00.000Z",
+      "end_time": "2026-01-16T03:30:00.000Z",
+      "location": "San Francisco",
+      "coordinates": {
+        "lat": 37.78,
+        "lng": -122.3925
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/yogmbte1",
+      "source_id": "evt-ntADIwnXdcH8MYQ"
+    },
+    {
+      "id": "luma-evt-7dyhOFaL7ayHH4c",
+      "title": "Daytona & Descope AI Builders - SF, January 2026 @Github",
+      "start_time": "2026-01-16T01:30:00.000Z",
+      "end_time": "2026-01-16T04:30:00.000Z",
+      "location": "San Francisco",
+      "coordinates": {
+        "lat": 37.7825,
+        "lng": -122.39
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/114qp7po",
+      "source_id": "evt-7dyhOFaL7ayHH4c"
+    },
+    {
+      "id": "luma-evt-xnsCaxmpLlp2KIe",
+      "title": "Founders Poker Night at AngelList Founders Cafe",
+      "start_time": "2026-01-16T01:30:00.000Z",
+      "end_time": "2026-01-16T04:30:00.000Z",
+      "location": "90 Gold St floor 1, San Francisco, CA 94111, USA",
+      "coordinates": {
+        "lat": 37.7967619,
+        "lng": -122.4034015
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/c2kfbfvy",
+      "source_id": "evt-xnsCaxmpLlp2KIe"
+    },
+    {
+      "id": "luma-evt-yO0Or6EA01cHkCH",
+      "title": "Regenerating the CA Bay Area Food System - Chapter Launch",
+      "start_time": "2026-01-16T01:30:00.000Z",
+      "end_time": "2026-01-16T03:30:00.000Z",
+      "location": "3359 26th St, San Francisco, CA 94110, USA",
+      "coordinates": {
+        "lat": 37.7489791,
+        "lng": -122.4173098
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/gmp6ujvb",
+      "source_id": "evt-yO0Or6EA01cHkCH"
+    },
+    {
+      "id": "luma-evt-ltHuvm4mQGSLnvy",
+      "title": "Scaling Cloud Native Search at Retool and Datadog",
+      "start_time": "2026-01-16T01:30:00.000Z",
+      "end_time": "2026-01-16T04:00:00.000Z",
+      "location": "San Francisco",
+      "coordinates": {
+        "lat": 37.785,
+        "lng": -122.3925
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/hnwpyukr",
+      "source_id": "evt-ltHuvm4mQGSLnvy"
+    },
+    {
+      "id": "eventbrite-1976523725670",
+      "title": "Design Competition Ready: Best Practices for Design Competition Confidence",
+      "start_time": "2026-01-15T17:30:00",
+      "end_time": "2026-01-15T20:00:00",
+      "location": "101 Henry Adams Galleria 144, San Francisco, CA 94103",
+      "coordinates": {
+        "lat": 37.7681477,
+        "lng": -122.4034548
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/design-competition-ready-best-practices-for-design-competition-confidence-tickets-1976523725670",
+      "source_id": "1976523725670"
+    },
+    {
+      "id": "luma-evt-HmZllIzPsT4cFQ2",
+      "title": "Agents Anonymous: Navigating the shift to agentic coding together",
+      "start_time": "2026-01-16T02:00:00.000Z",
+      "end_time": "2026-01-16T04:30:00.000Z",
+      "location": "San Francisco",
+      "coordinates": {
+        "lat": 37.79,
+        "lng": -122.3975
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/1zqcibjg",
+      "source_id": "evt-HmZllIzPsT4cFQ2"
+    },
+    {
+      "id": "luma-evt-ejcyUXOCFSDNBSO",
+      "title": "GP/LP Dinner - Inside Secondary Market",
+      "start_time": "2026-01-16T02:00:00.000Z",
+      "end_time": "2026-01-16T05:00:00.000Z",
+      "location": "San Francisco",
+      "coordinates": {
+        "lat": 37.77,
+        "lng": -122.4175
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/wfir8vgx",
+      "source_id": "evt-ejcyUXOCFSDNBSO"
+    },
+    {
+      "id": "luma-evt-fEf67bTG6kcb19i",
+      "title": "JPM Healthcare Week Perplexity Happy Hour",
+      "start_time": "2026-01-16T02:00:00.000Z",
+      "end_time": "2026-01-16T04:00:00.000Z",
+      "location": "San Francisco",
+      "coordinates": {
+        "lat": 37.7925,
+        "lng": -122.4
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/cxkrv83d",
+      "source_id": "evt-fEf67bTG6kcb19i"
+    },
+    {
+      "id": "luma-evt-EpYFwlOuAEy7QaW",
+      "title": "⚡️ SF Bay Area Data Engineering Happy Hour 🥂",
+      "start_time": "2026-01-16T02:00:00.000Z",
+      "end_time": "2026-01-16T04:00:00.000Z",
+      "location": "870 Market St #528, San Francisco, CA 94102, USA",
+      "coordinates": {
+        "lat": 37.785274699999995,
+        "lng": -122.4070502
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/vvlhg1pg",
+      "source_id": "evt-EpYFwlOuAEy7QaW"
+    },
+    {
+      "id": "luma-evt-4se5dXpWXrDftw4",
+      "title": "Water Futures: Flood Zone",
+      "start_time": "2026-01-16T02:00:00.000Z",
+      "end_time": "2026-01-16T03:30:00.000Z",
+      "location": "tiat, 151 Powell St, San Francisco, CA 94102, USA",
+      "coordinates": {
+        "lat": 37.7861601,
+        "lng": -122.4082452
+      },
+      "source": "luma",
+      "source_url": "https://lu.ma/floodzone",
+      "source_id": "evt-4se5dXpWXrDftw4"
+    },
+    {
+      "id": "eventbrite-1978358126412",
+      "title": "Empowering Voices: A Community Dialogue on Mental Health",
+      "start_time": "2026-01-15T18:00:00",
+      "end_time": "2026-01-15T19:00:00",
+      "location": "3092 16th Street, San Francisco, CA 94103",
+      "coordinates": {
+        "lat": 37.764964530147,
+        "lng": -122.42172718048
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/empowering-voices-a-community-dialogue-on-mental-health-tickets-1978358126412",
+      "source_id": "1978358126412"
+    },
+    {
+      "id": "eventbrite-1910778452789",
+      "title": "Varietopia with Paul F. Tompkins",
+      "start_time": "2026-01-15T19:30:00",
+      "end_time": "2026-01-15T21:00:00",
+      "location": "636 Jackson Street, San Francisco, CA 94133",
+      "coordinates": {
+        "lat": 37.7962679,
+        "lng": -122.4058174
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/varietopia-with-paul-f-tompkins-tickets-1910778452789",
+      "source_id": "1910778452789"
+    },
+    {
+      "id": "eventbrite-1910064497329",
+      "title": "CONNOR RATLIFF presents THE ACTING CLASS",
+      "start_time": "2026-01-15T19:30:00",
+      "end_time": "2026-01-15T21:00:00",
+      "location": "Landmark Building B Fort Mason Center, San Francisco, CA 94123",
+      "coordinates": {
+        "lat": 37.80674390000001,
+        "lng": -122.4318139
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/connor-ratliff-presents-the-acting-class-tickets-1910064497329",
+      "source_id": "1910064497329"
+    },
+    {
+      "id": "eventbrite-1979678231883",
+      "title": "What Does Maduro's Removal Mean for Venezuela? (Part 2/2)",
+      "start_time": "2026-01-15T19:30:00",
+      "end_time": "2026-01-15T20:30:00",
+      "location": "3092 16th Street, San Francisco, CA 94103",
+      "coordinates": {
+        "lat": 37.764964530147,
+        "lng": -122.42172718048
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/what-does-maduros-removal-mean-for-venezuela-part-22-tickets-1979678231883",
+      "source_id": "1979678231883"
+    },
+    {
+      "id": "eventbrite-1975904988009",
+      "title": "Mha Iri",
+      "start_time": "2026-01-15T21:00:00",
+      "end_time": "2026-01-16T00:00:00",
+      "location": "1015 Folsom St, San Francisco, CA 94103",
+      "coordinates": {
+        "lat": 37.7781117,
+        "lng": -122.4058001
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/mha-iri-tickets-1975904988009",
+      "source_id": "1975904988009"
+    },
+    {
+      "id": "eventbrite-1980337547915",
+      "title": "BENTHOUSE THURSDAY w/ DAYVIE | n808  | IceCreams  | Mike Kerrigan",
+      "start_time": "2026-01-15T21:00:00",
+      "end_time": "2026-01-16T02:00:00",
+      "location": "101 6th St, San Francisco, California (CA) 94103",
+      "coordinates": {
+        "lat": 37.780992,
+        "lng": -122.408515
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/benthouse-thursday-w-dayvie-n808-icecreams-mike-kerrigan-tickets-1980337547915",
+      "source_id": "1980337547915"
+    },
+    {
+      "id": "eventbrite-1967810749925",
+      "title": "Startup Accelerator - SF (Online/Offline)",
+      "start_time": "2026-01-16T11:00:00",
+      "end_time": "2026-01-16T13:00:00",
+      "location": "535. Mission st, San Francisco, CA 94105",
+      "coordinates": {
+        "lat": 37.7888785,
+        "lng": -122.398134
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/startup-accelerator-sf-onlineoffline-tickets-1967810749925",
+      "source_id": "1967810749925"
+    },
+    {
+      "id": "eventbrite-1911076634659",
+      "title": "SponTourCo",
+      "start_time": "2026-01-16T19:00:00",
+      "end_time": "2026-01-16T20:30:00",
+      "location": "636 Jackson Street, San Francisco, CA 94133",
+      "coordinates": {
+        "lat": 37.7962679,
+        "lng": -122.4058174
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/spontourco-tickets-1911076634659",
+      "source_id": "1911076634659"
+    },
+    {
+      "id": "eventbrite-1962643898734",
+      "title": "BATS Improv presents SF Noir: Fate Was Never Funnier",
+      "start_time": "2026-01-16T19:00:00",
+      "end_time": "2026-01-16T20:30:00",
+      "location": "Landmark Building B Fort Mason Center, San Francisco, CA 94123",
+      "coordinates": {
+        "lat": 37.80674390000001,
+        "lng": -122.4318139
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/bats-improv-presents-sf-noir-fate-was-never-funnier-tickets-1962643898734",
+      "source_id": "1962643898734"
+    },
+    {
+      "id": "eventbrite-1979415880182",
+      "title": "January Rhythms III",
+      "start_time": "2026-01-16T19:00:00",
+      "end_time": "2026-01-16T23:00:00",
+      "location": "473A Haight Street, San Francisco, CA 94117",
+      "coordinates": {
+        "lat": 37.7719923,
+        "lng": -122.4299692
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/january-rhythms-iii-tickets-1979415880182",
+      "source_id": "1979415880182"
+    },
+    {
+      "id": "eventbrite-1657774751909",
+      "title": "Music at Mechanics' Presents the Balourdet Quartet",
+      "start_time": "2026-01-16T19:00:00",
+      "end_time": "2026-01-16T20:30:00",
+      "location": "57 Post Street, San Francisco, CA 94104",
+      "coordinates": {
+        "lat": 37.7888616,
+        "lng": -122.4029759
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/music-at-mechanics-presents-the-balourdet-quartet-tickets-1657774751909",
+      "source_id": "1657774751909"
+    },
+    {
+      "id": "eventbrite-1965668403108",
+      "title": "The Hottest Stand-Up Show in Town",
+      "start_time": "2026-01-16T19:00:00",
+      "end_time": "2026-01-16T20:30:00",
+      "location": "988 Columbus Avenue, San Francisco, CA 94133",
+      "coordinates": {
+        "lat": 37.8033528,
+        "lng": -122.4142929
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/the-hottest-stand-up-show-in-town-tickets-1965668403108",
+      "source_id": "1965668403108"
+    },
+    {
+      "id": "eventbrite-1978685953953",
+      "title": "Nightcap Jazz & R&B Evening - The Outlet",
+      "start_time": "2026-01-16T21:00:00",
+      "end_time": "2026-01-17T02:00:00",
+      "location": "868 Mission Street, San Francisco, CA 94103",
+      "coordinates": {
+        "lat": 37.783239,
+        "lng": -122.4060553
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/nightcap-jazz-rb-evening-the-outlet-tickets-1978685953953",
+      "source_id": "1978685953953"
+    },
+    {
+      "id": "eventbrite-1977107130650",
+      "title": "GENRE: APOCALYPSE",
+      "start_time": "2026-01-16T21:00:00",
+      "end_time": "2026-01-16T23:59:00",
+      "location": "1123 Folsom Street, San Francisco, CA 94103",
+      "coordinates": {
+        "lat": 37.7761825,
+        "lng": -122.4083567
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/genre-apocalypse-tickets-1977107130650",
+      "source_id": "1977107130650"
+    },
+    {
+      "id": "eventbrite-1965502677418",
+      "title": "Dropout and SF Sketchfest Present: Um, Actually",
+      "start_time": "2026-01-16T21:30:00",
+      "end_time": "2026-01-16T23:00:00",
+      "location": "609 Sutter Street, San Francisco, CA 94102",
+      "coordinates": {
+        "lat": 37.788678,
+        "lng": -122.410458
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/dropout-and-sf-sketchfest-present-um-actually-tickets-1965502677418",
+      "source_id": "1965502677418"
+    },
+    {
+      "id": "eventbrite-1969995516621",
+      "title": "Drunk Theatre: SF vs LA - A Tale of Two Cities (and 10 Shots)",
+      "start_time": "2026-01-16T21:30:00",
+      "end_time": "2026-01-16T23:00:00",
+      "location": "Landmark Building B Fort Mason Center, San Francisco, CA 94123",
+      "coordinates": {
+        "lat": 37.80674390000001,
+        "lng": -122.4318139
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/drunk-theatre-sf-vs-la-a-tale-of-two-cities-and-10-shots-tickets-1969995516621",
+      "source_id": "1969995516621"
+    },
+    {
+      "id": "eventbrite-1969998593825",
+      "title": "Asian AF",
+      "start_time": "2026-01-16T21:30:00",
+      "end_time": "2026-01-16T23:00:00",
+      "location": "636 Jackson Street, San Francisco, CA 94133",
+      "coordinates": {
+        "lat": 37.7962679,
+        "lng": -122.4058174
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/asian-af-tickets-1969998593825",
+      "source_id": "1969998593825"
+    },
+    {
+      "id": "eventbrite-1979630682662",
+      "title": "Latino Fridays  at The Grand Nightclub 01.16.25",
+      "start_time": "2026-01-16T22:00:00",
+      "end_time": "2026-01-17T02:00:00",
+      "location": "520 4th Street, San Francisco, CA 94107",
+      "coordinates": {
+        "lat": 37.7790996,
+        "lng": -122.3979003
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/latino-fridays-at-the-grand-nightclub-011625-tickets-1979630682662",
+      "source_id": "1979630682662"
+    },
+    {
+      "id": "eventbrite-1830077804979",
+      "title": "Hybrid Minds",
+      "start_time": "2026-01-16T22:00:00",
+      "end_time": "2026-01-17T01:00:00",
+      "location": "1015 Folsom St, San Francisco, CA 94103",
+      "coordinates": {
+        "lat": 37.7781117,
+        "lng": -122.4058001
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/hybrid-minds-tickets-1830077804979",
+      "source_id": "1830077804979"
+    },
+    {
+      "id": "eventbrite-1979696549672",
+      "title": "Afro  & Latin House w/  JUANY BRAVO at MadaRae ►2 FOR 1 DRINKS 9P to 11P",
+      "start_time": "2026-01-16T22:00:00",
+      "end_time": "2026-01-17T03:00:00",
+      "location": "46 Minna Street, San Francisco, CA 94105",
+      "coordinates": {
+        "lat": 37.7885614,
+        "lng": -122.3982078
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/afro-latin-house-w-juany-bravo-at-madarae-2-for-1-drinks-9p-to-11p-tickets-1979696549672",
+      "source_id": "1979696549672"
+    },
+    {
+      "id": "eventbrite-1968844210032",
+      "title": "TDJ",
+      "start_time": "2026-01-16T22:00:00",
+      "end_time": "2026-01-17T01:00:00",
+      "location": "1015 Folsom St, San Francisco, CA 94103",
+      "coordinates": {
+        "lat": 37.7781117,
+        "lng": -122.4058001
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/tdj-tickets-1968844210032",
+      "source_id": "1968844210032"
+    },
+    {
+      "id": "eventbrite-1979289188243",
+      "title": "Hawthorn w/ Candee Beats, DJ Parrot, T40H + Nile & Guests",
+      "start_time": "2026-01-16T22:00:00",
+      "end_time": "2026-01-17T02:00:00",
+      "location": "46 Geary St, San Francisco, CA 94108",
+      "coordinates": {
+        "lat": 37.7880758,
+        "lng": -122.4041972
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/hawthorn-w-candee-beats-dj-parrot-t40h-nile-guests-tickets-1979289188243",
+      "source_id": "1979289188243"
+    },
+    {
+      "id": "eventbrite-1979988389573",
+      "title": "CLOSE FRIENDS 1.16",
+      "start_time": "2026-01-16T22:00:00",
+      "end_time": "2026-01-17T02:00:00",
+      "location": "647 Valencia Street, SAN FRANCISCO, CA 94110",
+      "coordinates": {
+        "lat": 37.7625064,
+        "lng": -122.4214116
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/close-friends-116-tickets-1979988389573",
+      "source_id": "1979988389573"
+    },
+    {
+      "id": "eventbrite-1979695041160",
+      "title": "Juany Bravo [Make The Girls Dance] at MadaRae",
+      "start_time": "2026-01-16T22:00:00",
+      "end_time": "2026-01-17T03:00:00",
+      "location": "46 minna street, San Francisco, CA 94105",
+      "coordinates": {
+        "lat": 37.7885614,
+        "lng": -122.3982078
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/juany-bravo-make-the-girls-dance-at-madarae-tickets-1979695041160",
+      "source_id": "1979695041160"
+    },
+    {
+      "id": "eventbrite-1976953381783",
+      "title": "Rodriguez Jr.",
+      "start_time": "2026-01-16T22:00:00",
+      "end_time": "2026-01-17T02:00:00",
+      "location": "316 11th Street, San Francisco, CA 94103",
+      "coordinates": {
+        "lat": 37.771391,
+        "lng": -122.413852
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/rodriguez-jr-tickets-1976953381783",
+      "source_id": "1976953381783"
+    },
+    {
+      "id": "eventbrite-1910711663019",
+      "title": "E Pluribus Motto with John Hodgman and Janet Varney",
+      "start_time": "2026-01-17T13:00:00",
+      "end_time": "2026-01-17T14:30:00",
+      "location": "Landmark Building B Fort Mason Center, San Francisco, CA 94123",
+      "coordinates": {
+        "lat": 37.80674390000001,
+        "lng": -122.4318139
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/e-pluribus-motto-with-john-hodgman-and-janet-varney-tickets-1910711663019",
+      "source_id": "1910711663019"
+    },
+    {
+      "id": "eventbrite-1974931238498",
+      "title": "Sunset Rooftop Party with Monkey Safari at Via Hotel.",
+      "start_time": "2026-01-17T13:00:00",
+      "end_time": "2026-01-17T18:00:00",
+      "location": "138 King Street, San Francisco, CA 94107",
+      "coordinates": {
+        "lat": 37.7793223,
+        "lng": -122.3909444
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/sunset-rooftop-party-with-monkey-safari-at-via-hotel-tickets-1974931238498",
+      "source_id": "1974931238498"
+    },
+    {
+      "id": "eventbrite-1974938527299",
+      "title": "Sunset Rooftop Day Party w/ MONKEY SAFARI at Hotel Via",
+      "start_time": "2026-01-17T13:00:00",
+      "end_time": "2026-01-17T18:00:00",
+      "location": "138 King Street, San Francisco, CA 94107",
+      "coordinates": {
+        "lat": 37.7793223,
+        "lng": -122.3909444
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/sunset-rooftop-day-party-w-monkey-safari-at-hotel-via-tickets-1974938527299",
+      "source_id": "1974938527299"
+    },
+    {
+      "id": "eventbrite-1980347744413",
+      "title": "Faithful to The Bay Watch Party - 49ERS vs Seahawks @ Mayes SF",
+      "start_time": "2026-01-17T16:00:00",
+      "end_time": "2026-01-17T22:00:00",
+      "location": "1233 Polk St, San Francisco, CA 94109",
+      "coordinates": {
+        "lat": 37.7883035,
+        "lng": -122.42044370000002
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/faithful-to-the-bay-watch-party-49ers-vs-seahawks-mayes-sf-tickets-1980347744413",
+      "source_id": "1980347744413"
+    },
+    {
+      "id": "eventbrite-1980348704284",
+      "title": "FAITHFUL TO THE BAY 49ERS VS SEAHAWKS VIEW PARTY | @ MAYES SAN FRANCISCO",
+      "start_time": "2026-01-17T16:00:00",
+      "end_time": "2026-01-17T22:00:00",
+      "location": "1233 Polk Street, San Francisco, CA 94109",
+      "coordinates": {
+        "lat": 37.7883035,
+        "lng": -122.4204437
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/faithful-to-the-bay-49ers-vs-seahawks-view-party-mayes-san-francisco-tickets-1980348704284",
+      "source_id": "1980348704284"
+    },
+    {
+      "id": "eventbrite-1866054692819",
+      "title": "Doug Loves Movies",
+      "start_time": "2026-01-17T16:00:00",
+      "end_time": "2026-01-17T17:30:00",
+      "location": "Landmark Building B Fort Mason Center, San Francisco, CA 94123",
+      "coordinates": {
+        "lat": 37.80674390000001,
+        "lng": -122.4318139
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/doug-loves-movies-tickets-1866054692819",
+      "source_id": "1866054692819"
+    },
+    {
+      "id": "eventbrite-1969989266928",
+      "title": "CLASS! with Chad the Bird and Sara Benincasa",
+      "start_time": "2026-01-17T16:00:00",
+      "end_time": "2026-01-17T17:30:00",
+      "location": "988 Columbus Avenue, San Francisco, CA 94133",
+      "coordinates": {
+        "lat": 37.8033528,
+        "lng": -122.4142929
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/class-with-chad-the-bird-and-sara-benincasa-tickets-1969989266928",
+      "source_id": "1969989266928"
+    },
+    {
+      "id": "eventbrite-1980347883830",
+      "title": "For The FAITHFUL Watch Party | 49ers vs Seahawks @ Valencia Room",
+      "start_time": "2026-01-17T16:00:00",
+      "end_time": "2026-01-17T22:00:00",
+      "location": "647 Valencia Street, San Francisco, CA 94110",
+      "coordinates": {
+        "lat": 37.7625064,
+        "lng": -122.4214116
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/for-the-faithful-watch-party-49ers-vs-seahawks-valencia-room-tickets-1980347883830",
+      "source_id": "1980347883830"
+    },
+    {
+      "id": "eventbrite-1965689508234",
+      "title": "Brian Henson Presents: Puppet Up! Uncensored",
+      "start_time": "2026-01-17T17:00:00",
+      "end_time": "2026-01-17T18:30:00",
+      "location": "3301 Lyon Street, San Francisco, CA 94123",
+      "coordinates": {
+        "lat": 37.8022889,
+        "lng": -122.4491583
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/brian-henson-presents-puppet-up-uncensored-tickets-1965689508234",
+      "source_id": "1965689508234"
+    },
+    {
+      "id": "eventbrite-1980414601384",
+      "title": "For The FAITHFUL Watch Party | 49ers vs Seahawks",
+      "start_time": "2026-01-17T17:00:00",
+      "end_time": "2026-01-17T21:00:00",
+      "location": "647 Valencia Street, San Francisco, CA 94110",
+      "coordinates": {
+        "lat": 37.7625064,
+        "lng": -122.4214116
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/for-the-faithful-watch-party-49ers-vs-seahawks-tickets-1980414601384",
+      "source_id": "1980414601384"
+    },
+    {
+      "id": "eventbrite-1980405322631",
+      "title": "For The FAITHFUL Watch Party | 49ers vs Seahawks @ The Valencia Room",
+      "start_time": "2026-01-17T17:00:00",
+      "end_time": "2026-01-17T21:00:00",
+      "location": "647 Valencia Street, San Francisco, CA 94110",
+      "coordinates": {
+        "lat": 37.7625064,
+        "lng": -122.4214116
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/for-the-faithful-watch-party-49ers-vs-seahawks-the-valencia-room-tickets-1980405322631",
+      "source_id": "1980405322631"
+    },
+    {
+      "id": "eventbrite-1977847163107",
+      "title": "Grandmaster Chris Chan's 85th Birthday Year of the Dragon Celebration",
+      "start_time": "2026-01-17T17:30:00",
+      "end_time": "2026-01-17T22:00:00",
+      "location": "818 Washington Street, San Francisco, CA 94108",
+      "coordinates": {
+        "lat": 37.7951677,
+        "lng": -122.4068647
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/grandmaster-chris-chans-85th-birthday-year-of-the-dragon-celebration-tickets-1977847163107",
+      "source_id": "1977847163107"
+    },
+    {
+      "id": "eventbrite-1962638700185",
+      "title": "Karl Ove Knausgaard: The School of Night with Rachel Kushner",
+      "start_time": "2026-01-17T18:00:00",
+      "end_time": "2026-01-17T20:30:00",
+      "location": "2515 Fillmore Street, San Francisco, CA 94115",
+      "coordinates": {
+        "lat": 37.7926453,
+        "lng": -122.435003
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/karl-ove-knausgaard-the-school-of-night-with-rachel-kushner-tickets-1962638700185",
+      "source_id": "1962638700185"
+    },
+    {
+      "id": "eventbrite-1977672760464",
+      "title": "Feels in the Club: A Night of Emotional Electronic Music",
+      "start_time": "2026-01-17T18:30:00",
+      "end_time": "2026-01-17T23:00:00",
+      "location": "473A Haight Street, San Francisco, CA 94117",
+      "coordinates": {
+        "lat": 37.7719923,
+        "lng": -122.4299692
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/feels-in-the-club-a-night-of-emotional-electronic-music-tickets-1977672760464",
+      "source_id": "1977672760464"
+    },
+    {
+      "id": "eventbrite-1963470650571",
+      "title": "Dropout and SF Sketchfest Present: Dirty Laundry",
+      "start_time": "2026-01-17T19:00:00",
+      "end_time": "2026-01-17T20:30:00",
+      "location": "636 Jackson Street, San Francisco, CA 94133",
+      "coordinates": {
+        "lat": 37.7962679,
+        "lng": -122.4058174
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/dropout-and-sf-sketchfest-present-dirty-laundry-tickets-1963470650571",
+      "source_id": "1963470650571"
+    },
+    {
+      "id": "eventbrite-1965688970626",
+      "title": "The Thrilling Adventure Hour",
+      "start_time": "2026-01-17T19:00:00",
+      "end_time": "2026-01-17T20:30:00",
+      "location": "609 Sutter Street, San Francisco, CA 94102",
+      "coordinates": {
+        "lat": 37.788678,
+        "lng": -122.410458
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/the-thrilling-adventure-hour-tickets-1965688970626",
+      "source_id": "1965688970626"
+    },
+    {
+      "id": "eventbrite-1918231424829",
+      "title": "Ify Nwadiwe",
+      "start_time": "2026-01-17T19:00:00",
+      "end_time": "2026-01-17T20:30:00",
+      "location": "988 Columbus Avenue, San Francisco, CA 94133",
+      "coordinates": {
+        "lat": 37.8033528,
+        "lng": -122.4142929
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/ify-nwadiwe-tickets-1918231424829",
+      "source_id": "1918231424829"
+    },
+    {
+      "id": "eventbrite-1972847050636",
+      "title": "Dance Brigade's Match Girrl",
+      "start_time": "2026-01-17T19:30:00",
+      "end_time": "2026-01-17T20:45:00",
+      "location": "3316 24th Street, San Francisco, CA 94110",
+      "coordinates": {
+        "lat": 37.7523139,
+        "lng": -122.41888019999999
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/dance-brigades-match-girrl-tickets-1972847050636",
+      "source_id": "1972847050636"
+    },
+    {
+      "id": "eventbrite-1979843941525",
+      "title": "Ricardo Peixoto & Carlos Oliveira",
+      "start_time": "2026-01-17T19:30:00",
+      "end_time": "2026-01-17T21:00:00",
+      "location": "2698 Folsom Street, San Francisco, CA 94110",
+      "coordinates": {
+        "lat": 37.75421559999999,
+        "lng": -122.41453760000002
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/ricardo-peixoto-carlos-oliveira-tickets-1979843941525",
+      "source_id": "1979843941525"
+    },
+    {
+      "id": "eventbrite-1975044141193",
+      "title": "The Masquerade  Ball - Largest Event of the Year for Single Professionals!",
+      "start_time": "2026-01-17T20:00:00",
+      "end_time": "2026-01-17T23:30:00",
+      "location": "335 Powell Street, San Francisco, CA 94102",
+      "coordinates": {
+        "lat": 37.78761799999999,
+        "lng": -122.4087882
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/the-masquerade-ball-largest-event-of-the-year-for-single-professionals-tickets-1975044141193",
+      "source_id": "1975044141193"
+    },
+    {
+      "id": "eventbrite-1758754976479",
+      "title": "SURGE⁴: Super Heroes",
+      "start_time": "2026-01-17T21:00:00",
+      "end_time": "2026-01-18T04:00:00",
+      "location": "900 Marin Street, San Francisco, CA 94124",
+      "coordinates": {
+        "lat": 37.7492774,
+        "lng": -122.3856944
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/surge4-super-heroes-tickets-1758754976479",
+      "source_id": "1758754976479"
+    },
+    {
+      "id": "eventbrite-1976959637494",
+      "title": "Subatomic Sound System + Screechy Dan| DJ Sep|Robert Rankin |Spliff Skankin",
+      "start_time": "2026-01-17T21:00:00",
+      "end_time": "2026-01-18T02:00:00",
+      "location": "119 Utah St, San Francisco, CA 94103",
+      "coordinates": {
+        "lat": 37.7674263,
+        "lng": -122.4062869
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/subatomic-sound-system-screechy-dan-dj-seprobert-rankin-spliff-skankin-tickets-1976959637494",
+      "source_id": "1976959637494"
+    },
+    {
+      "id": "eventbrite-1965667711038",
+      "title": "Standup Showcase",
+      "start_time": "2026-01-17T21:00:00",
+      "end_time": "2026-01-17T22:30:00",
+      "location": "988 Columbus Avenue, San Francisco, CA 94133",
+      "coordinates": {
+        "lat": 37.8033528,
+        "lng": -122.4142929
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/standup-showcase-tickets-1965667711038",
+      "source_id": "1965667711038"
+    },
+    {
+      "id": "eventbrite-1979699460378",
+      "title": "Afro House Night w/ LAZARE [ FRANCE ] at MADARAE ►2 FOR 1 DRINKS 9P to 11P",
+      "start_time": "2026-01-17T21:00:00",
+      "end_time": "2026-01-18T03:00:00",
+      "location": "46 Minna Street, San Francisco, CA 94105",
+      "coordinates": {
+        "lat": 37.7885614,
+        "lng": -122.3982078
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/afro-house-night-w-lazare-france-at-madarae-2-for-1-drinks-9p-to-11p-tickets-1979699460378",
+      "source_id": "1979699460378"
+    },
+    {
+      "id": "eventbrite-1980019283979",
+      "title": "Mioli and Monarch Present KAUSMIC",
+      "start_time": "2026-01-17T21:00:00",
+      "end_time": "2026-01-18T02:00:00",
+      "location": "101 6th St, San Francisco, CA 94103",
+      "coordinates": {
+        "lat": 37.7809743,
+        "lng": -122.4084128
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/mioli-and-monarch-present-kausmic-tickets-1980019283979",
+      "source_id": "1980019283979"
+    },
+    {
+      "id": "eventbrite-1910138227859",
+      "title": "The Big Team",
+      "start_time": "2026-01-17T21:30:00",
+      "end_time": "2026-01-17T23:00:00",
+      "location": "Landmark Building B Fort Mason Center, San Francisco, CA 94123",
+      "coordinates": {
+        "lat": 37.80674390000001,
+        "lng": -122.4318139
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/the-big-team-tickets-1910138227859",
+      "source_id": "1910138227859"
+    },
+    {
+      "id": "eventbrite-1872553490899",
+      "title": "Workjuice Improv",
+      "start_time": "2026-01-17T21:30:00",
+      "end_time": "2026-01-17T23:00:00",
+      "location": "609 Sutter Street, San Francisco, CA 94102",
+      "coordinates": {
+        "lat": 37.788678,
+        "lng": -122.410458
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/workjuice-improv-tickets-1872553490899",
+      "source_id": "1872553490899"
+    },
+    {
+      "id": "eventbrite-1962705607306",
+      "title": "Drunk Shrek",
+      "start_time": "2026-01-17T21:30:00",
+      "end_time": "2026-01-17T23:00:00",
+      "location": "636 Jackson Street, San Francisco, CA 94133",
+      "coordinates": {
+        "lat": 37.7962679,
+        "lng": -122.4058174
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/drunk-shrek-tickets-1962705607306",
+      "source_id": "1962705607306"
+    },
+    {
+      "id": "eventbrite-1978842126068",
+      "title": "RIDDIM NATION",
+      "start_time": "2026-01-17T22:00:00",
+      "end_time": "2026-01-18T05:00:00",
+      "location": "401 6th Street, San Francisco, CA 94103",
+      "coordinates": {
+        "lat": 37.77731199999999,
+        "lng": -122.403745
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/riddim-nation-tickets-1978842126068",
+      "source_id": "1978842126068"
+    },
+    {
+      "id": "eventbrite-1979289448020",
+      "title": "Hawthorn feat. Matt Meyer, BayAreaKev + Velvet Crown Collective",
+      "start_time": "2026-01-17T22:00:00",
+      "end_time": "2026-01-18T02:00:00",
+      "location": "46 Geary St, San Francisco, CA 94108",
+      "coordinates": {
+        "lat": 37.7880758,
+        "lng": -122.4041972
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/hawthorn-feat-matt-meyer-bayareakev-velvet-crown-collective-tickets-1979289448020",
+      "source_id": "1979289448020"
+    },
+    {
+      "id": "eventbrite-1980396844272",
+      "title": "Perreo Playhouse @ The Grand",
+      "start_time": "2026-01-17T22:00:00",
+      "end_time": "2026-01-18T02:00:00",
+      "location": "520 4th St, San Francisco, CA 94107",
+      "coordinates": {
+        "lat": 37.7790986,
+        "lng": -122.39789999999999
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/perreo-playhouse-the-grand-tickets-1980396844272",
+      "source_id": "1980396844272"
+    },
+    {
+      "id": "eventbrite-1980018631026",
+      "title": "AO Presents: The BASSment (A Time Capsule of Asake's Run)",
+      "start_time": "2026-01-17T22:00:00",
+      "end_time": "2026-01-18T02:00:00",
+      "location": "138 Mason Street, San Francisco, CA 94102",
+      "coordinates": {
+        "lat": 37.7848262,
+        "lng": -122.4093022
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/ao-presents-the-bassment-a-time-capsule-of-asakes-run-tickets-1980018631026",
+      "source_id": "1980018631026"
+    },
+    {
+      "id": "eventbrite-1962698973464",
+      "title": "Mo Willems: The Mo & Co. Show",
+      "start_time": "2026-01-18T11:00:00",
+      "end_time": "2026-01-18T12:30:00",
+      "location": "609 Sutter Street, San Francisco, CA 94102",
+      "coordinates": {
+        "lat": 37.788678,
+        "lng": -122.410458
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/mo-willems-the-mo-co-show-tickets-1962698973464",
+      "source_id": "1962698973464"
+    },
+    {
+      "id": "eventbrite-1979982962340",
+      "title": "Celebration: Divine Forces: Exploring the Power of the Orishas",
+      "start_time": "2026-01-18T12:30:00",
+      "end_time": "2026-01-18T17:00:00",
+      "location": "100 Larkin Street, San Francisco, CA 94102",
+      "coordinates": {
+        "lat": 37.77908189999999,
+        "lng": -122.4157961
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/celebration-divine-forces-exploring-the-power-of-the-orishas-tickets-1979982962340",
+      "source_id": "1979982962340"
+    },
+    {
+      "id": "eventbrite-1919160874839",
+      "title": "Jena Friedman: Motherf*cker",
+      "start_time": "2026-01-18T13:00:00",
+      "end_time": "2026-01-18T14:30:00",
+      "location": "Landmark Building B Fort Mason Center, San Francisco, CA 94123",
+      "coordinates": {
+        "lat": 37.80674390000001,
+        "lng": -122.4318139
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/jena-friedman-motherfcker-tickets-1919160874839",
+      "source_id": "1919160874839"
+    },
+    {
+      "id": "eventbrite-1974558375254",
+      "title": "**SOLD OUT** SF Cuddles - Cuddle Party at HeartLab! Sun Jan 18th 2026",
+      "start_time": "2026-01-18T13:00:00",
+      "end_time": "2026-01-18T17:30:00",
+      "location": "3095 21st St, San Francisco, CA 94110",
+      "coordinates": {
+        "lat": 37.7571007,
+        "lng": -122.4164318
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/sold-out-sf-cuddles-cuddle-party-at-heartlab-sun-jan-18th-2026-tickets-1974558375254",
+      "source_id": "1974558375254"
+    },
+    {
+      "id": "eventbrite-1968913022853",
+      "title": "Music & Comedy Showcase",
+      "start_time": "2026-01-18T14:00:00",
+      "end_time": "2026-01-18T15:30:00",
+      "location": "988 Columbus Avenue, San Francisco, CA 94133",
+      "coordinates": {
+        "lat": 37.8033528,
+        "lng": -122.4142929
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/music-comedy-showcase-tickets-1968913022853",
+      "source_id": "1968913022853"
+    },
+    {
+      "id": "eventbrite-1979256977901",
+      "title": "Mighty Real - MLK Weekend - SUNDAY",
+      "start_time": "2026-01-18T15:00:00",
+      "end_time": "2026-01-18T20:00:00",
+      "location": "316 11th St., San Francisco, CA 94103",
+      "coordinates": {
+        "lat": 37.771391,
+        "lng": -122.413852
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/mighty-real-mlk-weekend-sunday-tickets-1979256977901",
+      "source_id": "1979256977901"
+    },
+    {
+      "id": "eventbrite-1979624875292",
+      "title": "The Original Grown Folks Day Party (Monday Is a Holiday)",
+      "start_time": "2026-01-18T15:00:00",
+      "end_time": "2026-01-18T20:00:00",
+      "location": "868 Mission Street, San Francisco, CA 94103",
+      "coordinates": {
+        "lat": 37.783239,
+        "lng": -122.4060553
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/the-original-grown-folks-day-party-monday-is-a-holiday-tickets-1979624875292",
+      "source_id": "1979624875292"
+    },
+    {
+      "id": "eventbrite-1872887058609",
+      "title": "Hey Riddle Riddle",
+      "start_time": "2026-01-18T16:00:00",
+      "end_time": "2026-01-18T17:30:00",
+      "location": "Landmark Building B Fort Mason Center, San Francisco, CA 94123",
+      "coordinates": {
+        "lat": 37.80674390000001,
+        "lng": -122.4318139
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/hey-riddle-riddle-tickets-1872887058609",
+      "source_id": "1872887058609"
+    },
+    {
+      "id": "eventbrite-1969881617947",
+      "title": "Resonance",
+      "start_time": "2026-01-18T16:30:00",
+      "end_time": "2026-01-18T18:30:00",
+      "location": "2 Marina Boulevard, San Francisco, CA 94123",
+      "coordinates": {
+        "lat": 37.8088632,
+        "lng": -122.43143409999999
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/resonance-tickets-1969881617947",
+      "source_id": "1969881617947"
+    },
+    {
+      "id": "eventbrite-1978861451872",
+      "title": "Bachata in North Beach",
+      "start_time": "2026-01-18T18:00:00",
+      "end_time": "2026-01-18T23:00:00",
+      "location": "443 Broadway, San Francisco, CA 94133",
+      "coordinates": {
+        "lat": 37.7978148,
+        "lng": -122.4045312
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/bachata-in-north-beach-tickets-1978861451872",
+      "source_id": "1978861451872"
+    },
+    {
+      "id": "eventbrite-1872619638749",
+      "title": "Judge John Hodgman",
+      "start_time": "2026-01-18T19:30:00",
+      "end_time": "2026-01-18T21:00:00",
+      "location": "609 Sutter Street, San Francisco, CA 94102",
+      "coordinates": {
+        "lat": 37.788678,
+        "lng": -122.410458
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/judge-john-hodgman-tickets-1872619638749",
+      "source_id": "1872619638749"
+    },
+    {
+      "id": "eventbrite-1910241777579",
+      "title": "Deadhead Disco: San Francisco",
+      "start_time": "2026-01-18T21:00:00",
+      "end_time": "2026-01-19T02:00:00",
+      "location": "316 11th St., San Francisco, CA 94103",
+      "coordinates": {
+        "lat": 37.771391,
+        "lng": -122.413852
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/deadhead-disco-san-francisco-tickets-1910241777579",
+      "source_id": "1910241777579"
+    },
+    {
+      "id": "eventbrite-1978184810018",
+      "title": "Cozy - Throwback Bar Crawl - San Francisco - Soundtrack -  1/18 (21+)",
+      "start_time": "2026-01-18T21:00:00",
+      "end_time": "2026-01-19T02:00:00",
+      "location": "3192 16th Street, San Francisco, CA 94103",
+      "coordinates": {
+        "lat": 37.7649455,
+        "lng": -122.4238536
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/cozy-throwback-bar-crawl-san-francisco-soundtrack-118-21-tickets-1978184810018",
+      "source_id": "1978184810018"
+    },
+    {
+      "id": "eventbrite-1979665899998",
+      "title": "The After Party @ Valencia Room - San Francisco",
+      "start_time": "2026-01-18T21:30:00",
+      "end_time": "2026-01-19T02:00:00",
+      "location": "647 Valencia Street, San Francisco, CA 94110",
+      "coordinates": {
+        "lat": 37.7625064,
+        "lng": -122.4214116
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/the-after-party-valencia-room-san-francisco-tickets-1979665899998",
+      "source_id": "1979665899998"
+    },
+    {
+      "id": "eventbrite-1852053886029",
+      "title": "HealthTech, MedTech  Startups, Investors, Innovators Networking Event SF",
+      "start_time": "2026-01-19T19:00:00",
+      "end_time": "2026-01-19T22:00:00",
+      "location": "Noc Noc, 557 Haight Street, San Francisco, CA 94117",
+      "coordinates": {
+        "lat": 37.7718731,
+        "lng": -122.4314035
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/healthtech-medtech-startups-investors-innovators-networking-event-sf-tickets-1852053886029",
+      "source_id": "1852053886029"
+    },
+    {
+      "id": "eventbrite-1975114060323",
+      "title": "San Francisco HealthTech Startups, Investors, Innovators Networking Event",
+      "start_time": "2026-01-19T19:00:00",
+      "end_time": "2026-01-19T22:00:00",
+      "location": "557 Haight Street, San Francisco, CA 94117",
+      "coordinates": {
+        "lat": 37.7718731,
+        "lng": -122.4314035
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/san-francisco-healthtech-startups-investors-innovators-networking-event-tickets-1975114060323",
+      "source_id": "1975114060323"
+    },
+    {
+      "id": "eventbrite-1977568391293",
+      "title": "An Evening with Elizabeth Banks: An SF Sketchfest Tribute",
+      "start_time": "2026-01-19T19:30:00",
+      "end_time": "2026-01-19T21:00:00",
+      "location": "609 Sutter Street, San Francisco, CA 94102",
+      "coordinates": {
+        "lat": 37.788678,
+        "lng": -122.410458
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/an-evening-with-elizabeth-banks-an-sf-sketchfest-tribute-tickets-1977568391293",
+      "source_id": "1977568391293"
+    },
+    {
+      "id": "eventbrite-1974945959529",
+      "title": "San Francisco Bicycle Coalition 2026 Member Meeting",
+      "start_time": "2026-01-20T17:30:00",
+      "end_time": "2026-01-20T19:30:00",
+      "location": "601 Dolores St, San Francisco, CA 94110",
+      "coordinates": {
+        "lat": 37.7596624,
+        "lng": -122.4255436
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/san-francisco-bicycle-coalition-2026-member-meeting-tickets-1974945959529",
+      "source_id": "1974945959529"
+    },
+    {
+      "id": "eventbrite-1965679692876",
+      "title": "Killing My Lobster Presents: Legends & Laughter - Sketch Comedy on a Quest",
+      "start_time": "2026-01-20T19:30:00",
+      "end_time": "2026-01-20T21:00:00",
+      "location": "Landmark Building B Fort Mason Center, San Francisco, CA 94123",
+      "coordinates": {
+        "lat": 37.80674390000001,
+        "lng": -122.4318139
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/killing-my-lobster-presents-legends-laughter-sketch-comedy-on-a-quest-tickets-1965679692876",
+      "source_id": "1965679692876"
+    },
+    {
+      "id": "eventbrite-1969989602933",
+      "title": "So Say We All",
+      "start_time": "2026-01-20T19:30:00",
+      "end_time": "2026-01-20T21:00:00",
+      "location": "988 Columbus Avenue, San Francisco, CA 94133",
+      "coordinates": {
+        "lat": 37.8033528,
+        "lng": -122.4142929
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/so-say-we-all-tickets-1969989602933",
+      "source_id": "1969989602933"
+    },
+    {
+      "id": "eventbrite-1969998677074",
+      "title": "The SF Neo Futurists Are Feeling Funny",
+      "start_time": "2026-01-20T19:30:00",
+      "end_time": "2026-01-20T21:00:00",
+      "location": "636 Jackson Street, San Francisco, CA 94133",
+      "coordinates": {
+        "lat": 37.7962679,
+        "lng": -122.4058174
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/the-sf-neo-futurists-are-feeling-funny-tickets-1969998677074",
+      "source_id": "1969998677074"
+    },
+    {
+      "id": "eventbrite-1975334366264",
+      "title": "Pecha Kucha: Architecture and Manufacturing in the Bay Area",
+      "start_time": "2026-01-21T17:00:00",
+      "end_time": "2026-01-21T19:00:00",
+      "location": "2569 3rd Street, San Francisco, CA 94107",
+      "coordinates": {
+        "lat": 37.7568398,
+        "lng": -122.3877999
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/pecha-kucha-architecture-and-manufacturing-in-the-bay-area-tickets-1975334366264",
+      "source_id": "1975334366264"
+    },
+    {
+      "id": "eventbrite-1977941071991",
+      "title": "Wineluv Wednesdays:  The January Edition ft. Ram’s Gate, Honig & More!",
+      "start_time": "2026-01-21T17:00:00",
+      "end_time": "2026-01-21T20:00:00",
+      "location": "550 Montgomery Street #10th Floor, San Francisco, CA 94111",
+      "coordinates": {
+        "lat": 37.7945463,
+        "lng": -122.4029353
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/wineluv-wednesdays-the-january-edition-ft-rams-gate-honig-more-tickets-1977941071991",
+      "source_id": "1977941071991"
+    },
+    {
+      "id": "eventbrite-1977926524479",
+      "title": "SFAR 2026 Welcome Mixer",
+      "start_time": "2026-01-21T17:30:00",
+      "end_time": "2026-01-21T19:30:00",
+      "location": "119 Utah Street, San Francisco, CA 94103",
+      "coordinates": {
+        "lat": 37.7674694,
+        "lng": -122.4065056
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/sfar-2026-welcome-mixer-tickets-1977926524479",
+      "source_id": "1977926524479"
+    },
+    {
+      "id": "eventbrite-1977503818153",
+      "title": "2026 Public Domain Film Remix Contest Screening & Party",
+      "start_time": "2026-01-21T18:00:00",
+      "end_time": "2026-01-21T22:00:00",
+      "location": "300 Funston Avenue, San Francisco, CA 94118",
+      "coordinates": {
+        "lat": 37.782332,
+        "lng": -122.47164199999997
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/2026-public-domain-film-remix-contest-screening-party-tickets-1977503818153",
+      "source_id": "1977503818153"
+    },
+    {
+      "id": "eventbrite-1978758729627",
+      "title": "New Year’s Bingo",
+      "start_time": "2026-01-21T18:00:00",
+      "end_time": "2026-01-21T20:00:00",
+      "location": "275 6th Ave, San Francisco, CA 94118",
+      "coordinates": {
+        "lat": 37.78342689999999,
+        "lng": -122.4647252
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/new-years-bingo-tickets-1978758729627",
+      "source_id": "1978758729627"
+    },
+    {
+      "id": "eventbrite-1978305042637",
+      "title": "Practitioner Gathering - Networking Event for Health and Wellness Providers",
+      "start_time": "2026-01-21T18:00:00",
+      "end_time": "2026-01-21T20:00:00",
+      "location": "637 Irving Street, San Francisco, CA 94122",
+      "coordinates": {
+        "lat": 37.76387460000001,
+        "lng": -122.4648357
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/practitioner-gathering-networking-event-for-health-and-wellness-providers-tickets-1978305042637",
+      "source_id": "1978305042637"
+    },
+    {
+      "id": "eventbrite-1975118135512",
+      "title": "Art Battle San Francisco - January 21, 2026",
+      "start_time": "2026-01-21T19:00:00",
+      "end_time": "2026-01-21T22:00:00",
+      "location": "161 Erie Street, San Francisco, CA 94103",
+      "coordinates": {
+        "lat": 37.7689239,
+        "lng": -122.4194193
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/art-battle-san-francisco-january-21-2026-tickets-1975118135512",
+      "source_id": "1975118135512"
+    },
+    {
+      "id": "eventbrite-1872277756169",
+      "title": "Climate Town Town Hall",
+      "start_time": "2026-01-21T19:30:00",
+      "end_time": "2026-01-21T21:00:00",
+      "location": "636 Jackson Street, San Francisco, CA 94133",
+      "coordinates": {
+        "lat": 37.7962679,
+        "lng": -122.4058174
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/climate-town-town-hall-tickets-1872277756169",
+      "source_id": "1872277756169"
+    },
+    {
+      "id": "eventbrite-1969989819581",
+      "title": "Embarrassed By Night: Year of the Horse",
+      "start_time": "2026-01-21T19:30:00",
+      "end_time": "2026-01-21T21:00:00",
+      "location": "988 Columbus Avenue, San Francisco, CA 94133",
+      "coordinates": {
+        "lat": 37.8033528,
+        "lng": -122.4142929
+      },
+      "source": "eventbrite",
+      "source_url": "https://www.eventbrite.com/e/embarrassed-by-night-year-of-the-horse-tickets-1969989819581",
+      "source_id": "1969989819581"
+    }
+  ],
+  "last_updated": "2026-01-15T23:34:59.833Z"
+}
